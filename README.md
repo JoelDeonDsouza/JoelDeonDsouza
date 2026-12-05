@@ -285,8 +285,3 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/JoelDeonDsouza?tab=followers"><img src="https://img.shields.io/github/followers/JoelDeonDsouza?label=Followers&style=social" alt="Followers"></a>
-  <img src="https://komarev.com/ghpvc/?username=JoelDeonDsouza&label=Profile+views&style=flat" alt="Profile views">
-</p>
