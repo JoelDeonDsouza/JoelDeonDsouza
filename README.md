@@ -1,90 +1,57 @@
-
-<a href="#"><img src="wallpaper.png" width="100%"></a>
-
-
-<h1 align="center"> Hi I'm  Joel Deon D'souza</h1>
-<h3 align="center">"Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."</h3>
-
-
-## 🧑🏽‍💻 About Me:  <a href="https://joeldeondsouza.netlify.app/"> Portfolio</a>
-
-
-- I'm a full-stack developer (Mern Stack).
-
-- I am Fascinated by JavaScript and its frameworks.
-
-- I am currently learning web testing (QA) with Cypress.
-
-- A few of my projects are available on this GitHub.
-
-## 🛠 Languages and Tools:
-
-<p style="display:flex; align-items:center; flex-wrap:wrap; gap:10px;">
-    <a href="https://www.w3.org/html/" target="_blank">
-        <img src="https://img.icons8.com/color/48/000000/html-5.png" width="40"/>
-    </a>
-    <a href="https://www.w3schools.com/css/" target="_blank">
-        <img src="https://img.icons8.com/color/48/000000/css3.png" width="40"/>
-    </a>
-    <a href="https://getbootstrap.com" target="_blank">
-        <img src="https://img.icons8.com/color/48/000000/bootstrap.png" width="40"/>
-    </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-        <img src="https://img.icons8.com/color/48/000000/javascript.png" width="40"/>
-    </a>
-    <a href="https://reactjs.org/" target="_blank">
-        <img src="https://img.icons8.com/color/48/000000/react-native.png" width="40"/>
-    </a>
-    <a href="https://www.typescriptlang.org/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
-    </a>
-    <a href="https://nodejs.org" target="_blank">
-        <img src="https://img.icons8.com/color/48/000000/nodejs.png" width="40"/>
-    </a>
-    <a href="https://www.mongodb.com/" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40"/>
-    </a>
-    <a href="https://postman.com" target="_blank">
-        <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40"/>
-    </a>
-    <a href="https://git-scm.com/" target="_blank">
-        <img src="https://img.icons8.com/color/48/000000/git.png" width="40"/>
-    </a>
-    <a href="https://expressjs.com" target="_blank">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40"/>
-    </a>
-</p>
-
-<br/>
+<a href="https://joeldeondsouza.netlify.app/"><img src="wallpaper.png" width="100%" alt="Joel Deon D'souza banner"></a>
 
 <p align="center">
-    <a href="https://github-readme-streak-stats.herokuapp.com/?user=JoelDeonDsouza&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Joel's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=JoelDeonDsouza&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=1&pause=100000&color=58A6FF&center=true&vCenter=true&repeat=false&width=700&height=60&lines=Hi+%F0%9F%91%8B+I'm+Joel+Deon+D'souza" alt="Hi, I'm Joel Deon D'souza">
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C9D1D9&center=true&vCenter=true&width=700&height=40&lines=Full-Stack+(MERN)+Developer;JavaScript+Enthusiast;Learning+QA+with+Cypress" alt="Full-Stack MERN Developer, JavaScript Enthusiast, Learning QA with Cypress">
 </p>
 
-## 🏹 My Github Stats
-
-  <br/>
 <p align="center">
-  <a href="https://github.com/JoelDeonDsouza">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=JoelDeonDsouza&show_icons=true&theme=react&hide_border=true&bg_color=0D1117" />
-  </a>
-  <a href="https://github.com/JoelDeonDsouza">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoelDeonDsouza&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117" />
-  </a>
-</p>
-  <br/> 
-
-
-## 🔗 Connect with me:
-<p>
-
-<a href = "https://twitter.com/JoelDeonDsouza"><img src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a> 
-<a href = "https://medium.com/@jdeondsouza"><img src="https://miro.medium.com/fit/c/56/56/1*sHhtYhaCe2Uc3IU0IgKwIQ.png"/></a>
-- 📨  email-address **jdeondsouza@googlemail.com**
-
+  <a href="https://joeldeondsouza.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Portfolio"></a>
+  <a href="https://medium.com/@jdeondsouza"><img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://twitter.com/JoelDeonDsouza"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="mailto:jdeondsouza@googlemail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
 </p>
 
-## ∞ Followers
-<a href="https://github.com/JoelDeonDsouza?tab=followers"><img src="https://img.shields.io/github/followers/JoelDeonDsouza?label=Followers&style=social" alt="GitHub Badge"></a>
+<p align="center"><i>"Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."</i></p>
+
+---
+
+<h2 align="center">🧑🏽‍💻 About Me</h2>
+
+- 🔭 I build full-stack web apps with **MongoDB, Express, React and Node.js**
+- ⚡ I'm fascinated by **JavaScript** and its frameworks
+- 🌱 I'm currently learning **web testing (QA) with Cypress**
+- 📂 Have a look at [my projects](https://github.com/JoelDeonDsouza?tab=repositories)
+
+<h2 align="center">🛠 Languages and Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,nodejs,express,mongodb,git,postman,cypress&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap, Node.js, Express, MongoDB, Git, Postman, Cypress">
+</p>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JoelDeonDsouza&theme=github_dark" width="98%" alt="Profile details">
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JoelDeonDsouza&theme=github_dark" width="49%" alt="Top languages">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JoelDeonDsouza&theme=github_dark" width="49%" alt="Stats">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=JoelDeonDsouza&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub streak">
+</p>
+
+<h2 align="center">🚀 Space Shooter</h2>
+
+<p align="center">
+  <img src="space-shooter.gif" width="100%" alt="Spaceship shooting my contribution graph">
+</p>
+
+---
+
+<p align="center">
+  <a href="https://github.com/JoelDeonDsouza?tab=followers"><img src="https://img.shields.io/github/followers/JoelDeonDsouza?label=Followers&style=social" alt="Followers"></a>
+  <img src="https://komarev.com/ghpvc/?username=JoelDeonDsouza&label=Profile+views&style=flat" alt="Profile views">
+</p>
