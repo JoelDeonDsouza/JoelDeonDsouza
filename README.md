@@ -66,8 +66,14 @@
 ## 🏹 My Github Stats
 
   <br/>
- <a href="https://github.com/JoelDeonDsouza/github-readme-stats"><img alt="Joel's Github Stats" src="https://github-readme-stats-eight-theta.vercel.app/api?username=JoelDeonDsouza&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117"  /></a>
-  <a href="https://github.com/JoelDeonDsouza/github-readme-stats"><img alt="Joel's Top Languages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JoelDeonDsouza&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117"  /></a>
+<p align="center">
+  <a href="https://github.com/JoelDeonDsouza">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=JoelDeonDsouza&show_icons=true&theme=react&hide_border=true&bg_color=0D1117" />
+  </a>
+  <a href="https://github.com/JoelDeonDsouza">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoelDeonDsouza&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117" />
+  </a>
+</p>
   <br/> 
 
 
