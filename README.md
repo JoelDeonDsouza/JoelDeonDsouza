@@ -30,6 +30,20 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,bootstrap,nodejs,express,mongodb,git,postman,cypress&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Bootstrap, Node.js, Express, MongoDB, Git, Postman, Cypress">
 </p>
 
+<h2 align="center">📦 My npm Packages</h2>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/jistscript"><b>jistscript</b></a><br><br>
+  <a href="https://www.npmjs.com/package/jistscript"><img src="https://img.shields.io/npm/v/jistscript?style=for-the-badge&logo=npm&label=version&color=CB3837" alt="jistscript version"></a>
+  <a href="https://www.npmjs.com/package/jistscript"><img src="https://img.shields.io/npm/dt/jistscript?style=for-the-badge&label=downloads&color=0D1117" alt="jistscript downloads"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/eye-ux"><b>eye-ux</b></a><br><br>
+  <a href="https://www.npmjs.com/package/eye-ux"><img src="https://img.shields.io/npm/v/eye-ux?style=for-the-badge&logo=npm&label=version&color=CB3837" alt="eye-ux version"></a>
+  <a href="https://www.npmjs.com/package/eye-ux"><img src="https://img.shields.io/npm/dt/eye-ux?style=for-the-badge&label=downloads&color=0D1117" alt="eye-ux downloads"></a>
+</p>
+
 <h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
@@ -41,12 +55,6 @@
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=JoelDeonDsouza&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub streak">
-</p>
-
-<h2 align="center">🚀 Space Shooter</h2>
-
-<p align="center">
-  <img src="space-shooter.gif" width="100%" alt="Spaceship shooting my contribution graph">
 </p>
 
 ---
